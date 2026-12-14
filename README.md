@@ -1,140 +1,89 @@
-# 📝 To-Do List Application
+# 🌐 Personal Portfolio Website
 
-A simple, modern, and responsive To-Do List web application built using **HTML, CSS, Bootstrap 5, JavaScript, Python, and Flask**. It helps users organize daily activities, manage tasks, and improve productivity.
+Welcome to my personal portfolio! 👋
 
-## 🚀 About the Project
+This portfolio showcases my skills, projects, education, achievements, and technical interests as a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-The To-Do List Application is designed to make everyday task management easier. Users can add, view, update, complete, and delete tasks through a clean and user-friendly interface.
+## ✨ About the Project
 
-## ✨ Features
+The Personal Portfolio Website is designed to represent my professional profile and development journey. It provides a simple and interactive platform to showcase my technical skills, academic projects, and personal interests.
 
-- ➕ Add new tasks.
-- 📋 View all tasks.
-- ✏️ Edit existing tasks.
-- ✅ Mark tasks as completed.
-- 🗑️ Delete tasks.
-- 📊 Dashboard to track task progress.
-- 🎨 Modern and responsive UI/UX design.
-- 📱 Mobile-friendly interface.
-- 💳 Credits section to display available credits or points.
+## 🚀 Features
 
-## 🛠️ Technologies Used
+- 🏠 **Home Section** – Introduction and personal information.
+- 👩‍💻 **About Me** – Information about my background and interests.
+- 🛠️ **Skills** – Technical skills and technologies I work with.
+- 📂 **Projects** – Showcase of my academic and personal projects.
+- 🎓 **Education** – Academic qualifications and background.
+- 📄 **Resume** – Option to view and download my resume in PDF format.
+- 📬 **Contact** – Contact information and social media links.
+- 📱 **Responsive Design** – Compatible with desktop, tablet, and mobile devices.
 
-### Frontend
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
+## 💻 Technologies Used
 
-### Backend
-- Python
-- Flask
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and layout |
+| Bootstrap | Responsive design |
+| JavaScript | Interactive functionality |
 
-### Database
-- SQLite (if used in the project)
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
-Todo-List-App/
+Personal-Portfolio/
 │
-├── app.py
-├── requirements.txt
-├── README.md
+├── index.html
+├── about.html
+├── projects.html
+├── contact.html
 │
-├── templates/
-│   ├── index.html
-│   └── ...
+├── css/
+│   └── style.css
 │
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   ├── js/
-│   │   └── script.js
-│   └── images/
+├── js/
+│   └── script.js
 │
-└── database/
-    └── ...
+├── images/
+│   └── profile.png
+│
+├── assets/
+│   └── resume.pdf
+│
+└── README.md
 ```
 
-*Note: The project structure may vary depending on the implementation.*
+## ⚙️ How to Run the Project
 
-## ⚙️ Installation and Setup
+1. Clone this repository:
 
-### 1. Clone the Repository
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
 
-```bash
-git clone https://github.com/your-username/your-repository-name.git
-```
+2. Open the project folder in VS Code.
 
-### 2. Navigate to the Project Folder
+3. Open `index.html` in your browser.
 
-```bash
-cd Todo-List-App
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv env
-```
-
-### 4. Activate the Virtual Environment
-
-**Windows:**
-
-```bash
-env\Scripts\activate
-```
-
-### 5. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 6. Run the Application
-
-```bash
-python app.py
-```
-
-### 7. Open in Browser
-
-Visit:
-
-```text
-http://127.0.0.1:5000/
-```
-
+4. Alternatively, use the Live Server extension in VS Code.
 
 ## 🎯 Project Objectives
 
-- Learn frontend and backend web development.
-- Understand Flask application development.
-- Practice database connectivity.
-- Improve task management through a web application.
-- Develop practical software development skills.
+- Build a professional online presence.
+- Showcase technical knowledge and projects.
+- Improve frontend development skills.
+- Create a platform to connect with recruiters and developers.
 
 ## 🔮 Future Enhancements
 
-- 🔐 User registration and login.
-- 🔔 Task reminders and notifications.
-- 📅 Calendar integration.
-- 📈 Productivity reports and analytics.
-- 🌙 Dark mode.
-- 🏆 Task completion rewards and credit system.
+- Add a downloadable resume.
+- Integrate a working contact form.
+- Add more projects and certifications.
+- Improve animations and user experience.
+- Deploy the portfolio using GitHub Pages.
 
-## 👩‍💻 Developer
+## 👩‍💻 About Me
 
-Developed as a learning project to improve practical skills in web development and Python Flask.
+I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I am passionate about software development, learning new technologies, and building innovative projects.
 
-## 📄 License
-
-This project is created for educational and learning purposes.
-
----
-
-⭐ If you find this project useful, consider giving this repository a star!
-
-**Happy Coding! 💻🚀**
+I enjoy exploring new concepts and continuously improving my technical and problem-solving skills.
